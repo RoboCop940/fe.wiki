@@ -4,7 +4,8 @@ Redis（Remote Dictionary Server )，即远程字典服务，是一个开源的�
 
 https://www.npmjs.com/package/redis
 
-`const redis = require('redis');
+`
+const redis = require('redis');
 const bluebird = require('bluebird');
 bluebird.promisifyAll(redis.RedisClient.prototype); // 可以用await方式
 bluebird.promisifyAll(redis.Multi.prototype);
