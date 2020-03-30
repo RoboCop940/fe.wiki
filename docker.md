@@ -12,3 +12,10 @@ Docker 是一个开源的应用容器引擎，让开发者可以打包他们的�
 （7）每个小的服务都可以进行集群，docker对资源的利用比较小，可以在一台服务器启动多台，相比其他产品对服务器的I/O使用上要多例如(启动storm)。
 （8）可以多平台部署
 ![](https://img2018.cnblogs.com/blog/450977/201905/450977-20190512115951746-136143052.png)
+
+SHELL指令允许覆盖用于shell形式的命令的默认shell 。Linux上的默认shell是["/bin/sh", “-c”]，
+/bin/bash -l -c
+-l Make bash act as if it had been invoked as a login shell
+-c If the -c option is present, then commands are read from string.
+
+
